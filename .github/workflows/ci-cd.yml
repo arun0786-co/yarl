@@ -804,7 +804,7 @@ jobs:
         fi
     - name: Make Release
       if: steps.gh-release.outputs.exists != 'true'
-      uses: aio-libs/create-release@v1.6.6
+      uses: aio-libs/create-release@e0311ae0908bb042d8256aa766610e550dbe9aa9 # v1.6.6
       with:
         changes_file: CHANGES.rst
         version_file: ${{ env.PROJECT_NAME }}/__init__.py
