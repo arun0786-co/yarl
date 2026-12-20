@@ -106,7 +106,7 @@ jobs:
       id: calc-cache-key-files
       uses: ./.github/actions/cache-keys
     - name: Set up pip cache
-      uses: re-actors/cache-python-deps@release/v1
+      uses: re-actors/cache-python-deps@cb5e4347cdcefa232fd1cc80cd4a0865d9d100da # release/v1
       with:
         cache-key-for-dependency-files: >-
           ${{ steps.calc-cache-key-files.outputs.cache-key-for-dep-files }}
