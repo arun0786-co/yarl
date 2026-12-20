@@ -388,7 +388,7 @@ jobs:
     - name: Checkout project
       uses: actions/checkout@v7
     - name: Retrieve the project source from an sdist inside the GHA artifact
-      uses: re-actors/checkout-python-sdist@release/v2
+      uses: re-actors/checkout-python-sdist@b6ab0b813de236d32c98654865a6fa415ec1ce4e # release/v2
       with:
         source-tarball-name: >-
           ${{ needs.pre-setup.outputs.sdist-artifact-name }}
